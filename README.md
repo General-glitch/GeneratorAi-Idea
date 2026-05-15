@@ -1,0 +1,2 @@
+# GeneratorAi-Idea
+AI GENERATOR 
